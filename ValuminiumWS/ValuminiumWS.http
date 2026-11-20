@@ -1,0 +1,6 @@
+@ValuminiumWS_HostAddress = http://localhost:5299
+
+GET {{ValuminiumWS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
